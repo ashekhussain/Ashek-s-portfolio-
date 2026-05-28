@@ -1,0 +1,48 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;800&family=Poppins:wght@300;400;500;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Poppins", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Montserrat", ui-sans-serif, system-ui, sans-serif;
+  
+  --color-primary: #FFD600;
+  --color-dark: #0A0A0A;
+  --color-navy: #1D0F4E;
+  --color-offwhite: #F8F9FA;
+  --color-lavender: #E6E6FA;
+  --color-paleblue: #F0F8FF;
+}
+
+body {
+  background-color: var(--color-offwhite);
+  color: var(--color-dark);
+  overflow-x: hidden;
+}
+
+.glass {
+  background: rgba(255, 255, 255, 0.4);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.6);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+}
+
+.glass-dark {
+  background: rgba(10, 10, 10, 0.6);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+}
+
+/* Ribbed background for Web Banner section */
+.ribbed-bg {
+  background: repeating-linear-gradient(
+    90deg,
+    #1D0F4E,
+    #1D0F4E 4px,
+    #150a3b 4px,
+    #150a3b 8px
+  );
+  box-shadow: inset 0 0 100px rgba(0,0,0,0.8);
+}

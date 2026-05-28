@@ -1,0 +1,6 @@
+{
+  "name": "Ashek Portfolio",
+  "description": "Premium visual designer portfolio using a Glassmorphism and 3D Minimalist aesthetic.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
